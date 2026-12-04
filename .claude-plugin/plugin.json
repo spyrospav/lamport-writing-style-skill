@@ -1,0 +1,10 @@
+{
+  "name": "lamport-writing-style",
+  "description": "A Claude skill that rewrites existing text in the style of Leslie Lamport: plain, precise, problem-first prose with no hype.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Spyros Pavlatos",
+    "email": "pavlatos@seas.upenn.edu"
+  },
+  "keywords": ["writing", "style", "editing", "technical-writing", "lamport"]
+}
