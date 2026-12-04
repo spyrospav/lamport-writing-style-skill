@@ -39,11 +39,12 @@ install.sh             symlinks the skill into ~/.claude/skills
 **As a Claude Code plugin.** From Claude Code:
 
 ```
-/plugin marketplace add /path/to/lamport-writing-style-skill
+/plugin marketplace add spyrospav/lamport-writing-style-skill
 /plugin install lamport-writing-style@lamport-writing-style
 ```
 
-Once the repo is on GitHub, replace the path with `owner/repo`.
+To install from a local clone, pass its path to `/plugin marketplace add`
+instead.
 
 **On claude.ai or the API.** Zip the `skills/lamport-style` directory and
 upload it as a custom skill.
